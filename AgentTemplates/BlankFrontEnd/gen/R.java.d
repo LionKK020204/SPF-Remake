@@ -1,0 +1,23 @@
+/home/khiem/Smartphone-Pentest-Framework/AgentTemplates/BlankFrontEnd/gen/com/example/blankfrontend/R.java \
+ : /home/khiem/Smartphone-Pentest-Framework/AgentTemplates/AndroidAgent/res/layout/main.xml \
+/home/khiem/Smartphone-Pentest-Framework/AgentTemplates/AndroidAgent/res/layout/camera_surface.xml \
+/home/khiem/Smartphone-Pentest-Framework/AgentTemplates/AndroidAgent/res/raw/config \
+/home/khiem/Smartphone-Pentest-Framework/AgentTemplates/AndroidAgent/res/drawable-mdpi/ic_launcher.png \
+/home/khiem/Smartphone-Pentest-Framework/AgentTemplates/AndroidAgent/res/values/strings.xml \
+/home/khiem/Smartphone-Pentest-Framework/AgentTemplates/AndroidAgent/res/drawable-hdpi/ic_launcher.png \
+/home/khiem/Smartphone-Pentest-Framework/AgentTemplates/AndroidAgent/res/drawable-ldpi/ic_launcher.png \
+/home/khiem/Smartphone-Pentest-Framework/AgentTemplates/AndroidAgent/bin/res/drawable-mdpi/ic_launcher.png \
+/home/khiem/Smartphone-Pentest-Framework/AgentTemplates/AndroidAgent/bin/res/drawable-hdpi/ic_launcher.png \
+/home/khiem/Smartphone-Pentest-Framework/AgentTemplates/AndroidAgent/bin/res/drawable-ldpi/ic_launcher.png \
+/home/khiem/Smartphone-Pentest-Framework/AgentTemplates/BlankFrontEnd/res/layout/activity_blank_front_end.xml \
+/home/khiem/Smartphone-Pentest-Framework/AgentTemplates/BlankFrontEnd/res/drawable-xhdpi/ic_action_search.png \
+/home/khiem/Smartphone-Pentest-Framework/AgentTemplates/BlankFrontEnd/res/drawable-xhdpi/ic_launcher.png \
+/home/khiem/Smartphone-Pentest-Framework/AgentTemplates/BlankFrontEnd/res/drawable-mdpi/ic_action_search.png \
+/home/khiem/Smartphone-Pentest-Framework/AgentTemplates/BlankFrontEnd/res/drawable-mdpi/ic_launcher.png \
+/home/khiem/Smartphone-Pentest-Framework/AgentTemplates/BlankFrontEnd/res/values/styles.xml \
+/home/khiem/Smartphone-Pentest-Framework/AgentTemplates/BlankFrontEnd/res/values/strings.xml \
+/home/khiem/Smartphone-Pentest-Framework/AgentTemplates/BlankFrontEnd/res/drawable-hdpi/ic_action_search.png \
+/home/khiem/Smartphone-Pentest-Framework/AgentTemplates/BlankFrontEnd/res/drawable-hdpi/ic_launcher.png \
+/home/khiem/Smartphone-Pentest-Framework/AgentTemplates/BlankFrontEnd/res/menu/activity_blank_front_end.xml \
+/home/khiem/Smartphone-Pentest-Framework/AgentTemplates/BlankFrontEnd/res/drawable-ldpi/ic_launcher.png \
+/home/khiem/Smartphone-Pentest-Framework/AgentTemplates/BlankFrontEnd/bin/AndroidManifest.xml \
